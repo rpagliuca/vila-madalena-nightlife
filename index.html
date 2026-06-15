@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vila Madalena Nightlife — Melhores Lugares para Sair em SP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">São Paulo · Vila Madalena</span>
+      <h1 class="hero-title">A Noite<br /><span class="neon-text">Começa Aqui</span></h1>
+      <p class="hero-subtitle">15 lugares imperdíveis para viver a noite mais vibrante de SP</p>
+      <a href="#lugares" class="hero-cta">Explorar lugares</a>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="lugares">
+    <!-- Filter Bar -->
+    <section class="filter-section">
+      <div class="container">
+        <div class="filter-header">
+          <p class="place-count"><span id="count">15</span> lugares imperdíveis</p>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="bar">Bares</button>
+            <button class="filter-btn" data-filter="balada">Baladas</button>
+            <button class="filter-btn" data-filter="boteco">Botecos</button>
+            <button class="filter-btn" data-filter="especial">Especiais</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Grid -->
+    <section class="cards-section">
+      <div class="container">
+        <div class="cards-grid" id="cards-grid">
+
+          <!-- 1. Bar LiLi -->
+          <article class="card fade-in" data-category="bar" data-link="https://www.instagram.com/barlili.sp/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80'); background-color: #1a0a2e;">
+              <span class="card-type bar">Bar</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Bar LiLi</h2>
+              <p class="card-address">Rua Aspicuelta · Vila Madalena</p>
+              <p class="card-highlight">O bar-balada mais hypado da Vila Madalena. Grafites de Dicesar Love, ambientes instagramáveis em vários andares e uma estrutura de som e iluminação de primeira.</p>
+              <div class="card-tags">
+                <span>Música ao vivo</span>
+                <span>Instagramável</span>
+                <span>Funk & Pagode</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Qui–Dom · a partir das 22h</span>
+                <a class="card-link" href="https://www.instagram.com/barlili.sp/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. SubAstor -->
+          <article class="card fade-in" data-category="especial" data-link="https://subastor.com.br/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?auto=format&fit=crop&w=800&q=80'); background-color: #0d0d1a;">
+              <span class="card-type especial">Speakeasy</span>
+              <span class="card-price">$$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">SubAstor</h2>
+              <p class="card-address">Rua Delfina, 163 · Vila Madalena</p>
+              <p class="card-highlight">Bar oculto no subsolo do Bar Astor, atrás de cortinas de veludo. Inspirado nos speakeasies da era da Proibição, com alta coquetelaria e atmosfera dos anos 50 e 60.</p>
+              <div class="card-tags">
+                <span>Speakeasy</span>
+                <span>Alta coquetelaria</span>
+                <span>Atmosfera única</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Ter–Sáb · 19h–0h</span>
+                <a class="card-link" href="https://subastor.com.br/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Bar Astor -->
+          <article class="card fade-in" data-category="bar" data-link="https://barastor.com.br/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=800&q=80'); background-color: #0d1a0d;">
+              <span class="card-type bar">Bar</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Bar Astor</h2>
+              <p class="card-address">Rua Delfina, 163 · Vila Madalena</p>
+              <p class="card-highlight">Clássico elegante da Vila Madalena com drinks autorais e uma culinária de dar água na boca. O andar de cima esconde o famoso SubAstor — mas o Astor por si só já vale a visita.</p>
+              <div class="card-tags">
+                <span>Clássico</span>
+                <span>Drinks autorais</span>
+                <span>Gastronomia</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Seg–Sáb · 12h–2h</span>
+                <a class="card-link" href="https://barastor.com.br/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Empório Sagarana -->
+          <article class="card fade-in" data-category="boteco" data-link="https://www.baressp.com.br/bares/emporio-sagarana-vila-madalena">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=800&q=80'); background-color: #1a0a00;">
+              <span class="card-type boteco">Boteco</span>
+              <span class="card-price">$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Empório Sagarana</h2>
+              <p class="card-address">Rua Aspicuelta, 271 · Vila Madalena</p>
+              <p class="card-highlight">Templo da cachaça com 600 rótulos e mais de 100 cervejas especiais. Clima mineiro, mesas rústicas e petiscos irresistíveis como o Bolinho de Mexidinho.</p>
+              <div class="card-tags">
+                <span>600 cachaças</span>
+                <span>Clima mineiro</span>
+                <span>Petiscos</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Ter–Sáb · 14h–1h · Dom/Seg até 22h</span>
+                <a class="card-link" href="https://www.baressp.com.br/bares/emporio-sagarana-vila-madalena" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Posto 6 -->
+          <article class="card fade-in" data-category="bar" data-link="https://www.guiadasemana.com.br/bares-drinks/noticia/os-melhores-bares-da-vila-madalena">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=80'); background-color: #1a0d0a;">
+              <span class="card-type bar">Bar</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Posto 6</h2>
+              <p class="card-address">Vila Madalena · São Paulo</p>
+              <p class="card-highlight">Decoração retrô inspirada no calçadão de Copacabana e clima descontraído. Eleito duas vezes o melhor bar de São Paulo pela Revista Veja — lugar obrigatório.</p>
+              <div class="card-tags">
+                <span>Melhor de SP · Veja</span>
+                <span>Retrô</span>
+                <span>Descontraído</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Seg–Dom</span>
+                <a class="card-link" href="https://www.guiadasemana.com.br/bares-drinks/noticia/os-melhores-bares-da-vila-madalena" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Vila 567 -->
+          <article class="card fade-in" data-category="bar" data-link="https://www.westwing.com.br/guiar/bares-vila-madalena/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=800&q=80'); background-color: #0a1a1a;">
+              <span class="card-type bar">Rooftop</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Vila 567</h2>
+              <p class="card-address">Vila Madalena · São Paulo</p>
+              <p class="card-highlight">450m² com pegada industrial e rooftop com teto retrátil. Isolamento acústico diferenciado permite curtição até as 5h da manhã. A festa que não para.</p>
+              <div class="card-tags">
+                <span>Rooftop</span>
+                <span>Até 5h</span>
+                <span>Industrial</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Qui–Dom · até 5h</span>
+                <a class="card-link" href="https://www.westwing.com.br/guiar/bares-vila-madalena/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Boteco Todos os Santos -->
+          <article class="card fade-in" data-category="boteco" data-link="https://www.colunadeturismo.com.br/2025/02/10/veja-os-bares-e-baladas-da-vila-madalena/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=800&q=80'); background-color: #1a1a00;">
+              <span class="card-type boteco">Boteco</span>
+              <span class="card-price">$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Boteco Todos os Santos</h2>
+              <p class="card-address">Vila Madalena · São Paulo</p>
+              <p class="card-highlight">Música ao vivo com samba, pagode, sertanejo, funk e pop. Descontração de boteco com a energia de uma balada — para todos os gostos e idades.</p>
+              <div class="card-tags">
+                <span>Música ao vivo</span>
+                <span>Samba & Pagode</span>
+                <span>Para todos</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Sex–Dom</span>
+                <a class="card-link" href="https://www.colunadeturismo.com.br/2025/02/10/veja-os-bares-e-baladas-da-vila-madalena/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Bar do Beco -->
+          <article class="card fade-in" data-category="bar" data-link="https://www.guiadasemana.com.br/bares/noticia/os-10-melhores-bares-da-vila-madalena">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1541367777708-7905fe3296c0?auto=format&fit=crop&w=800&q=80'); background-color: #0a001a;">
+              <span class="card-type bar">Bar</span>
+              <span class="card-price">$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Bar do Beco</h2>
+              <p class="card-address">Beco do Batman · Vila Madalena</p>
+              <p class="card-highlight">No famoso Beco do Batman, entre grafites e street art de tirar o fôlego. Mesas ao ar livre, quintal rodeado por árvores frutíferas, cervejas especiais e um happy hour inesquecível.</p>
+              <div class="card-tags">
+                <span>Beco do Batman</span>
+                <span>Ao ar livre</span>
+                <span>Street art</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Ter–Dom</span>
+                <a class="card-link" href="https://www.guiadasemana.com.br/bares/noticia/os-10-melhores-bares-da-vila-madalena" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Madeleine Bar -->
+          <article class="card fade-in" data-category="especial" data-link="https://www.baressp.com.br/bares-na-rua-aspicuelta">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=800&q=80'); background-color: #001a1a;">
+              <span class="card-type especial">Jazz</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Madeleine Bar</h2>
+              <p class="card-address">Rua Aspicuelta · Vila Madalena</p>
+              <p class="card-highlight">O refúgio do jazz no coração da Vila Madalena. Ambiente intimista, drinks sofisticados e música ao vivo que transporta você para os grandes cabarés do mundo.</p>
+              <div class="card-tags">
+                <span>Jazz ao vivo</span>
+                <span>Intimista</span>
+                <span>Drinks sofisticados</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Qua–Dom</span>
+                <a class="card-link" href="https://www.baressp.com.br/bares-na-rua-aspicuelta" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Salve Jorge -->
+          <article class="card fade-in" data-category="boteco" data-link="https://www.guiadasemana.com.br/bares/noticia/os-10-melhores-bares-da-vila-madalena">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=800&q=80'); background-color: #1a0a0a;">
+              <span class="card-type boteco">Boteco</span>
+              <span class="card-price">$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Salve Jorge</h2>
+              <p class="card-address">Vila Madalena · São Paulo</p>
+              <p class="card-highlight">Ambiente charmoso e descontraído com as melhores porções do bairro. O Galetinho na Brasa é uma instituição. Perfeito para uma noite leve e gostosa com amigos.</p>
+              <div class="card-tags">
+                <span>Galetinho na Brasa</span>
+                <span>Porções</span>
+                <span>Charmoso</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Seg–Dom</span>
+                <a class="card-link" href="https://www.guiadasemana.com.br/bares/noticia/os-10-melhores-bares-da-vila-madalena" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Enfarta Madalena -->
+          <article class="card fade-in" data-category="balada" data-link="https://www.baressp.com.br/baladas/enfarta-madalena">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1566737236500-c8ac5536531b?auto=format&fit=crop&w=800&q=80'); background-color: #1a001a;">
+              <span class="card-type balada">Balada</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Enfarta Madalena</h2>
+              <p class="card-address">Rua Fidalga, 46 · Vila Madalena</p>
+              <p class="card-highlight">A balada mais eclética de São Paulo desde 1996. 5 ambientes, 2 pistas de dança, 5 camarotes e um fumódromo. Uma noite aqui é uma aventura completa.</p>
+              <div class="card-tags">
+                <span>Desde 1996</span>
+                <span>2 pistas</span>
+                <span>Eclética</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Sex–Sáb · 23h–6h</span>
+                <a class="card-link" href="https://www.baressp.com.br/baladas/enfarta-madalena" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. NOLA Bar -->
+          <article class="card fade-in" data-category="balada" data-link="https://www.nolabar.com.br/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80'); background-color: #00001a;">
+              <span class="card-type balada">Underground</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">NOLA Bar</h2>
+              <p class="card-address">Rua Mourato Coelho, 1156 · Vila Madalena</p>
+              <p class="card-highlight">12 anos cultivando a cena underground de SP. Rap e hip-hop com os maiores artistas nacionais e internacionais. Uma experiência autêntica longe do mainstream.</p>
+              <div class="card-tags">
+                <span>Rap & Hip-Hop</span>
+                <span>Underground</span>
+                <span>12 anos</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Sex–Sáb</span>
+                <a class="card-link" href="https://www.nolabar.com.br/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13. Savannah Club -->
+          <article class="card fade-in" data-category="balada" data-link="https://savannahclub.com.br/">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1605289982774-9a6fef564df8?auto=format&fit=crop&w=800&q=80'); background-color: #001a0a;">
+              <span class="card-type balada">Balada</span>
+              <span class="card-price">$$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Savannah Club</h2>
+              <p class="card-address">Vila Madalena · São Paulo</p>
+              <p class="card-highlight">A balada tropical mais icônica da Vila Madalena. Drinks autorais, música eletrônica de qualidade e um público apaixonado por noites intensas. Deixe o trópico tomar conta.</p>
+              <div class="card-tags">
+                <span>Tropical</span>
+                <span>Música eletrônica</span>
+                <span>Icônico</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Sex–Sáb</span>
+                <a class="card-link" href="https://savannahclub.com.br/" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14. Quitandinha -->
+          <article class="card fade-in" data-category="bar" data-link="https://www.tripadvisor.com/Attractions-g303631-Activities-c20-zfn7593167-Sao_Paulo_State_of_Sao_Paulo.html">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80'); background-color: #1a1a0a;">
+              <span class="card-type bar">Bar</span>
+              <span class="card-price">$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Quitandinha</h2>
+              <p class="card-address">Vila Madalena · São Paulo</p>
+              <p class="card-highlight">O spot perfeito durante a semana. Música ao vivo, cervejas bem geladas e petiscos para acompanhar. Descontraído, acessível e com aquele clima gostoso de Vila Madalena.</p>
+              <div class="card-tags">
+                <span>Casual</span>
+                <span>Música ao vivo</span>
+                <span>Semana</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Seg–Dom</span>
+                <a class="card-link" href="https://www.tripadvisor.com/Attractions-g303631-Activities-c20-zfn7593167-Sao_Paulo_State_of_Sao_Paulo.html" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 15. Banqueta Bar -->
+          <article class="card fade-in" data-category="especial" data-link="https://www.baressp.com.br/bares-na-rua-aspicuelta">
+            <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80'); background-color: #1a0a1a;">
+              <span class="card-type especial">Coquetelaria</span>
+              <span class="card-price">$$</span>
+            </div>
+            <div class="card-body">
+              <h2 class="card-name">Banqueta Bar</h2>
+              <p class="card-address">Rua Aspicuelta · Vila Madalena</p>
+              <p class="card-highlight">Coquetelaria autoral que valoriza ingredientes tipicamente brasileiros. Cada drink é uma história de terroir nacional. Ideal para happy hour refinado ou encontros especiais.</p>
+              <div class="card-tags">
+                <span>Coquetelaria</span>
+                <span>Ingredientes BR</span>
+                <span>Happy hour</span>
+              </div>
+              <div class="card-footer">
+                <span class="card-hours">Ter–Sáb</span>
+                <a class="card-link" href="https://www.baressp.com.br/bares-na-rua-aspicuelta" target="_blank" rel="noopener">Ver mais →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">VM<span class="neon-text">NL</span></span>
+          <p>Vila Madalena Nightlife Guide</p>
+        </div>
+        <div class="footer-info">
+          <p>Última atualização: 15 de junho de 2026</p>
+          <p>Feito com amor por São Paulo 🌃</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
